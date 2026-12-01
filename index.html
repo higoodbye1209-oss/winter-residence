@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#251e1a"><meta name="description" content="走进暖金色的圣诞大平层，亲手点亮两棵圣诞树、壁炉和满天星灯，看全景窗外的雪缓缓落下。">
+<title>雪夜私邸 · Maison de Noël</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23271e19'/%3E%3Cpath d='m16 3 3 10 10 3-10 3-3 10-3-10-10-3 10-3z' fill='%23f3d49a'/%3E%3C/svg%3E">
+<link rel="preload" href="salon.webp" as="image"><link rel="stylesheet" href="residence.css"><script src="residence.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-brand" viewBox="0 0 24 27"><path d="M12 1v3m-2 0h4v3h-4z"/><path d="M12 6C8 9 3 11 3 16a9 9 0 0 0 18 0c0-5-5-7-9-10Z"/><path d="M12 9v13M6 15.5h12M8 12l8 7m0-7-8 7"/></symbol><symbol id="i-ivory" viewBox="0 0 24 24"><path d="m12 2-5 7h3l-6 7h3l-3 4h16l-3-4h3l-6-7h3zM12 20v3"/></symbol><symbol id="i-ruby" viewBox="0 0 24 24"><path d="m12 2-5 7h3l-6 7h3l-3 4h16l-3-4h3l-6-7h3zM12 20v3"/><path d="m9 11 5 2m-5 3 7 2"/></symbol><symbol id="i-hearth" viewBox="0 0 24 24"><path d="M3 21h18M5 20V7h14v13M3 7V4h18v3Z"/><path d="M12 19c-4 0-5-3-3-5 .5 1 1 1.2 1.5 1.2-.3-1.8.8-3.5 2.3-4.8 0 3.1 3.7 4.3 2.2 7-.6 1.1-1.7 1.6-3 1.6Z"/></symbol><symbol id="i-canopy" viewBox="0 0 24 24"><path d="M2 4q10 8 20 0M6 7v4m6-3v8m6-9v4"/><path d="m6 11 1.5 2L6 15l-1.5-2zM12 16l1.5 2-1.5 2-1.5-2zM18 11l1.5 2-1.5 2-1.5-2z"/></symbol><symbol id="i-reading" viewBox="0 0 24 24"><path d="M8 3h8l3 10H5zM12 13v7m-5 1h10"/></symbol><symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.4 7l17.2 10M3.4 17 20.6 7M9 4l3 3 3-3M9 20l3-3 3 3M4 10.5l4.4-.9L7 5.4m13 8.1-4.4.9 1.4 4.2M4 13.5l4.4.9L7 18.6m13-8.1-4.4-.9L17 5.4"/></symbol><symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></symbol><symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zm13 1 5 5m0-5-5 5"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol><symbol id="i-collapse" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.2c1.3 6.1 3.7 8.5 9.8 9.8-6.1 1.3-8.5 3.7-9.8 9.8-1.3-6.1-3.7-8.5-9.8-9.8 6.1-1.3 8.5-3.7 9.8-9.8Z"/></symbol><symbol id="i-touch" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><path d="m10 9 4 11 2-4 4-2z"/></symbol><symbol id="i-view" viewBox="0 0 24 24"><path d="M2 6c7 3 13 3 20 0v12c-7 3-13 3-20 0zM6 9v6m12-6v6"/></symbol></defs></svg>
+<header class="mast">
+  <div class="identity"><svg class="icon mark" aria-hidden="true"><use href="#i-brand"/></svg><span class="wordmark" lang="fr">Maison de Noël</span><span class="brand-rule"></span><h1>雪夜私邸</h1></div>
+  <div class="actions"><button id="audio" class="nav-btn" type="button" aria-label="环境声" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-mute"/></svg><span>环境声</span></button><span class="action-rule"></span><button id="immerse" type="button" class="nav-btn" aria-label="进入沉浸模式"><svg class="icon " aria-hidden="true"><use href="#i-expand"/></svg><span>沉浸</span></button></div>
+</header>
+<main>
+  <section class="scene" aria-label="可交互的圣诞客厅全景">
+    <div class="stage" id="stage">
+      <img class="photo" src="salon.webp" alt="暖金星幕下的现代大平层，白金圣诞树与酒红圣诞树分立于石材壁炉和全景雪窗旁。" draggable="false" fetchpriority="high">
+      <img class="plate" data-plate="ivory" src="ivory.webp" alt="" draggable="false">
+<img class="plate" data-plate="ruby" src="ruby.webp" alt="" draggable="false">
+<img class="plate" data-plate="hearth" src="hearth.webp" alt="" draggable="false">
+<img class="plate" data-plate="canopy" src="canopy.webp" alt="" draggable="false">
+<img class="plate" data-plate="reading" src="reading.webp" alt="" draggable="false">
+      <canvas id="weather" width="1672" height="941" aria-hidden="true"></canvas>
+      <button class="hotspot" data-light="ivory" style="--x:14%;--y:38%" type="button" aria-label="白金圣诞树" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg><span>白金圣诞树</span></button>
+<button class="hotspot" data-light="ruby" style="--x:68.3%;--y:40.5%" type="button" aria-label="酒红圣诞树" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg><span>酒红圣诞树</span></button>
+<button class="hotspot" data-light="hearth" style="--x:32.4%;--y:55.3%" type="button" aria-label="壁炉" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg><span>壁炉</span></button>
+<button class="hotspot" data-light="canopy" style="--x:55%;--y:12.6%" type="button" aria-label="星幕灯" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg><span>星幕灯</span></button>
+<button class="hotspot" data-light="reading" style="--x:94%;--y:49.4%" type="button" aria-label="阅读灯" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg><span>阅读灯</span></button>
+    </div>
+    <div class="scene-hint"><svg class="icon " aria-hidden="true"><use href="#i-touch"/></svg><span id="hint">轻点光标，开关灯光</span></div>
+    <button type="button" class="return-btn" id="leave"><svg class="icon " aria-hidden="true"><use href="#i-collapse"/></svg>退出沉浸</button>
+  </section>
+  <div class="pan-strip" hidden><svg class="icon " aria-hidden="true"><use href="#i-view"/></svg><label for="pan">全景视角</label><input id="pan" type="range" min="0" max="100" value="23" aria-label="左右移动全景视角"></div>
+  <section class="console" aria-label="客厅控制">
+    <div class="light-panel"><div class="section-label"><h2>室内灯光</h2><span id="count">5 / 5 已点亮</span></div>
+    <div class="switch-grid"><button type="button" class="light-btn" data-light="ivory" aria-label="白金圣诞树" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-ivory"/></svg><span>白金树</span><i aria-hidden="true"></i></button><button type="button" class="light-btn" data-light="ruby" aria-label="酒红圣诞树" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-ruby"/></svg><span>酒红树</span><i aria-hidden="true"></i></button><button type="button" class="light-btn" data-light="hearth" aria-label="壁炉" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-hearth"/></svg><span>壁炉</span><i aria-hidden="true"></i></button><button type="button" class="light-btn" data-light="canopy" aria-label="星幕灯" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-canopy"/></svg><span>星幕灯</span><i aria-hidden="true"></i></button><button type="button" class="light-btn" data-light="reading" aria-label="阅读灯" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-reading"/></svg><span>阅读灯</span><i aria-hidden="true"></i></button></div></div>
+    <div class="snow-panel"><div class="section-label"><h2><svg class="icon " aria-hidden="true"><use href="#i-snow"/></svg>窗外落雪</h2></div><div class="snow-options" role="group" aria-label="降雪强度"><button type="button" data-snow="0" aria-pressed="false">停雪</button><button type="button" data-snow="1" aria-pressed="true">轻雪</button><button type="button" data-snow="2" aria-pressed="false">大雪</button></div></div>
+  </section>
+</main>
+<p id="status" class="sr-only" role="status"></p>
+</body></html>
